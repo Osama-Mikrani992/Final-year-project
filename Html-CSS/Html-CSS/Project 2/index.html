@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="apply_box">
+      <h1>
+        Job Application <span class="title_small">(Web)</span>
+      </h1>
+      <form action="">
+        <div class="form_container">
+          <div class="form_control">
+            <label for="first_name">First Name</label>
+            <input id="first_name" name="first_name" placeholder="Enter First Name..." required />
+          </div>
+          <div class="form_control">
+            <label for="last_name">Last Name</label>
+            <input id="last_name" name="last_name" placeholder="Enter Last Name..." required />
+          </div>
+          <div class="form_control">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter Email..." required />
+          </div>
+          <div class="form_control">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter Phone Number..." required />
+          </div>
+          <div class="form_control">
+            <label for="job_role">Job Role</label>
+            <select id="job_role" name="job_role" required>
+              <option value="">Select Job Role</option>
+              <option value="frontend">Frontend Developer</option>
+              <option value="backend">Backend Developer</option>
+              <option value="full_stack">Full Stack Developer</option>
+              <option value="ui_ux">UI UX Designer</option>
+            </select>
+          </div>
+          <div class="form_control">
+            <label for="experience">Experience Level</label>
+            <select id="experience" name="experience">
+              <option value="">Select Experience</option>
+              <option value="fresher">Fresher</option>
+              <option value="1-3">1–3 Years</option>
+              <option value="3-5">3–5 Years</option>
+              <option value="5+">5+ Years</option>
+            </select>
+          </div>
+          <div class="form_control">
+            <label>Skills</label>
+            <div class="checkbox_group">
+              <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+              <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+              <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+              <label><input type="checkbox" name="skills" value="React"> React</label>
+              <label><input type="checkbox" name="skills" value="Node.js"> Node.js</label>
+            </div>
+          </div>
+          <div class="textarea_control">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="4" placeholder="Enter Address..." required></textarea>
+          </div>
+          <div class="form_control">
+            <label for="city">City</label>
+            <input id="city" name="city" placeholder="Enter City Name..." required />
+          </div>
+          <div class="form_control">
+            <label for="pincode">Pincode</label>
+            <input type="number" id="pincode" name="pincode" placeholder="Enter Pincode..." required />
+          </div>
+          <div class="form_control">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+          <div class="form_control">
+            <label for="upload">Upload Your CV</label>
+            <input type="file" id="upload" name="upload" required />
+          </div>
+          <div class="form_control">
+            <label for="linkedin">LinkedIn / Portfolio</label>
+            <input type="url" id="linkedin" name="linkedin" placeholder="Enter Profile URL..." />
+          </div>
+          <div class="form_control">
+            <label for="salary">Expected Salary</label>
+            <input type="number" id="salary" name="salary" placeholder="Enter Expected Salary..." />
+          </div>
+          <div class="form_control">
+            <label>Availability</label>
+            <div class="radio_group">
+              <label><input type="radio" name="availability" value="immediate"> Immediate</label>
+              <label><input type="radio" name="availability" value="1month"> 1 Month</label>
+              <label><input type="radio" name="availability" value="3months"> 3 Months</label>
+            </div>
+          </div>
+          <div class="textarea_control">
+            <label for="cover_letter">Cover Letter</label>
+            <textarea id="cover_letter" name="cover_letter" rows="4" placeholder="Write a short cover letter..."></textarea>
+          </div>
+        </div>
+        <div class="button_container">
+          <button type="submit">Apply Now</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

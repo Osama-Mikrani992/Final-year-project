@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parallax Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- THEME TOGGLE -->
+  <input type="checkbox" id="theme-toggle" hidden>
+  <div class="page">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">Parallax</div>
+      <ul class="nav-links">
+        <li><a href="#sec1">Home</a></li>
+        <li><a href="#sec2">About</a></li>
+        <li><a href="#sec3">Explore</a></li>
+      </ul>
+      <label for="theme-toggle" class="toggle-btn">🌙</label>
+    </nav>
+
+    <!-- Hero Parallax -->
+    <section class="pimg1">
+      <div class="overlay"></div>
+      <div class="ptext"><span class="textBg">Parallax Website</span></div>
+    </section>
+
+    <!-- Section 1 -->
+    <section id="sec1" class="section section-light">
+      <h2>Section One</h2>
+      <p>Discover the beauty of the natural world and learn why protecting nature matters.</p>
+
+      <!-- 🌿 EXPLORE NATURE BUTTON -->
+      <a href="https://www.nationalgeographic.com/nature" target="_blank" class="btn">
+        🌿 Explore More
+      </a>
+    </section>
+
+    <!-- Parallax 2 -->
+    <section class="pimg2">
+      <div class="overlay"></div>
+      <div class="ptext"><span class="textBg">Explore Nature</span></div>
+    </section>
+
+    <!-- Section 2 -->
+    <section id="sec2" class="section section-dark">
+      <h2>Section Two</h2>
+      <p>Nature gives us forests, oceans, wildlife, and fresh air. Let's appreciate and protect it.</p>
+      <a href="#sec3" class="btn btn-light">Discover More</a>
+    </section>
+
+    <!-- Parallax 3 -->
+    <section class="pimg3">
+      <div class="overlay"></div>
+      <div class="ptext"><span class="textBg">Look Deep Into Nature</span></div>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="sec3" class="section section-light">
+      <h2>Section Three</h2>
+      <p>Take time to explore nature and reconnect with the environment around you.</p>
+      <a href="#top" class="btn">Back to Top</a>
+    </section>
+
+    <footer>
+      <p>© 2026 Parallax Website | Built with Pure HTML & CSS</p>
+    </footer>
+
+  </div>
+</body>
+</html>

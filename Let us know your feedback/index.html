@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Let us know your feedback</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="feedback-card" aria-labelledby="title">
+      <h1 id="title">Let us know your feedback</h1>
+      <p class="sub">Choose an emoji that matches your experience</p>
+
+      <form id="feedback-form">
+        <div class="emoji-row" role="radiogroup" aria-label="Feedback rating">
+          <button type="button" class="emoji" data-value="1" aria-checked="false" aria-label="Very bad">😡</button>
+          <button type="button" class="emoji" data-value="2" aria-checked="false" aria-label="Bad">😕</button>
+          <button type="button" class="emoji" data-value="3" aria-checked="false" aria-label="Okay">😐</button>
+          <button type="button" class="emoji" data-value="4" aria-checked="false" aria-label="Good">🙂</button>
+          <button type="button" class="emoji" data-value="5" aria-checked="false" aria-label="Excellent">😍</button>
+        </div>
+
+        <label for="comments" class="visually-hidden">Comments</label>
+        <textarea id="comments" name="comments" placeholder="Tell us more (optional)" rows="4"></textarea>
+
+        <div class="actions">
+          <button id="submit-btn" type="submit" disabled>Send feedback</button>
+          <button id="clear-btn" type="button" class="ghost">Clear</button>
+        </div>
+      </form>
+
+      <div id="thankyou" class="thankyou hidden" role="status" aria-live="polite">
+        <div class="thanks-emoji" id="thanks-emoji">🎉</div>
+        <h2>Thanks for your feedback!</h2>
+        <p>We appreciate you taking the time to help us improve.</p>
+        <button id="reset-btn" class="btn-white">Send another</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+:root{--bg1:#0f172a;--bg2:#071031;--card:#ffffff;--accent1:#7c3aed;--accent2:#06b6d4}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,Segoe UI,system-ui,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:#0b1220;display:flex;align-items:center;justify-content:center;padding:24px}
+.page{width:100%;max-width:920px}
+.feedback-card{background:linear-gradient(180deg,rgba(255,255,255,0.95),rgba(250,250,250,0.9));border-radius:16px;padding:28px 28px 20px;box-shadow:0 12px 30px rgba(2,6,23,0.45);backdrop-filter:blur(6px);text-align:center}
+#title{font-size:1.6rem;margin-bottom:6px;color:#0b1220}
+.sub{color:#475569;margin-bottom:18px}
+.emoji-row{display:flex;gap:14px;justify-content:center;margin-bottom:18px}
+.emoji{background:linear-gradient(180deg,#fff,#fafafa);border:0;width:72px;height:72px;border-radius:20px;font-size:2.1rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;box-shadow:0 8px 18px rgba(11,17,32,0.18)}
+.emoji:focus{outline:3px solid rgba(99,102,241,0.18);outline-offset:4px}
+.emoji:hover{transform:translateY(-6px)}
+.emoji[aria-checked="true"]{transform:translateY(-10px) scale(1.06);box-shadow:0 18px 36px rgba(2,6,23,0.28);background:linear-gradient(135deg,var(--accent1),var(--accent2));color:#fff}
+textarea{width:100%;resize:vertical;padding:12px;border-radius:12px;border:1px solid rgba(11,17,32,0.06);box-shadow:inset 0 2px 6px rgba(2,6,23,0.02);margin-bottom:16px;font-size:1rem}
+.actions{display:flex;gap:12px;justify-content:center}
+#submit-btn{background:linear-gradient(90deg,var(--accent1),var(--accent2));border:0;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 10px 24px rgba(99,102,241,0.18)}
+#submit-btn:disabled{opacity:.5;cursor:not-allowed}
+.ghost{background:transparent;border:1px solid rgba(11,17,32,0.06);padding:10px 14px;border-radius:12px;cursor:pointer}
+.thankyou{padding:18px}
+.hidden{display:none}
+.thanks-emoji{font-size:2.6rem;margin-bottom:8px}
+.btn-white{background:#fff;border:0;padding:10px 14px;border-radius:10px;margin-top:12px;cursor:pointer}
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+@media (max-width:540px){.emoji{width:60px;height:60px;font-size:1.8rem;border-radius:14px}.feedback-card{padding:20px}}

@@ -1,0 +1,149 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* PAGE WRAPPER FOR THEME SWITCH */
+.page {
+  transition: background 0.4s, color 0.4s;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00c6ff;
+}
+
+.toggle-btn {
+  cursor: pointer;
+  font-size: 20px;
+  color: white;
+}
+
+/* PARALLAX */
+.pimg1, .pimg2, .pimg3 {
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pimg1 { background-image: url(images/image1.png); min-height: 100vh; }
+.pimg2 { background-image: url(images/image2.png); }
+.pimg3 { background-image: url(images/image3.png); }
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.ptext {
+  position: relative;
+  color: white;
+  font-size: 32px;
+  letter-spacing: 4px;
+  animation: fadeIn 2s ease;
+}
+
+.textBg {
+  background: rgba(0,0,0,0.6);
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-light { background: #f4f4f4; color: #333; }
+.section-dark { background: #1c1c1c; color: #eee; }
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-light {
+  background: linear-gradient(45deg, #ff9966, #ff5e62);
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+}
+
+/* FADE ANIMATION */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* 🌙 DARK MODE USING CHECKBOX */
+#theme-toggle:checked ~ .page {
+  background: #121212;
+  color: #eee;
+}
+
+#theme-toggle:checked ~ .page .section-light {
+  background: #1e1e1e;
+  color: #eee;
+}
+
+#theme-toggle:checked ~ .page .navbar {
+  background: rgba(20,20,20,0.9);
+}

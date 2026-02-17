@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Guesser - Global Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="container">
+        <div class="header">
+            <h1 class="title">🌍 Weather Guesser</h1>
+            <p class="subtitle">Get real-time weather information for any city</p>
+        </div>
+        
+        <div class="search-container">
+            <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+                <input 
+                    type="text" 
+                    id="cityInput" 
+                    class="search-input" 
+                    placeholder="Search for a city..."
+                    autocomplete="off"
+                >
+                <button class="search-btn" onclick="searchWeather()">
+                    <span>Search</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Fetching weather data...</p>
+        </div>
+
+        <div id="weatherResult" class="weather-result" style="display: none;">
+            <div class="weather-card">
+                <div class="card-header">
+                    <div class="location-info">
+                        <h2 id="cityName" class="city-name"></h2>
+                        <p id="coordinator" class="coordinator"></p>
+                    </div>
+                    <button class="refresh-btn" onclick="refreshWeather()" title="Refresh">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="1 4 1 10 7 10"></polyline>
+                            <polyline points="23 20 23 14 17 14"></polyline>
+                            <path d="M20.49 9A9 9 0 0 0 5.64 5.64M3.51 15A9 9 0 0 0 18.36 18.36"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="weather-info">
+                    <div class="temp-section">
+                        <div class="weather-icon-large" id="weatherIcon"></div>
+                        <div class="temperature-wrapper">
+                            <div class="temperature" id="temperature"></div>
+                            <div class="description" id="description"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="details-grid">
+                        <div class="detail-item cold-effect">
+                            <div class="detail-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v20M2 12h20"></path>
+                                </svg>
+                                <span>Feels Like</span>
+                            </div>
+                            <span class="value" id="feelsLike"></span>
+                        </div>
+                        <div class="detail-item humidity-effect">
+                            <div class="detail-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                                </svg>
+                                <span>Humidity</span>
+                            </div>
+                            <span class="value" id="humidity"></span>
+                        </div>
+                        <div class="detail-item wind-effect">
+                            <div class="detail-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9.59 0.885L15.2 16.01M9.59 0.885L18.94 7.01"></path>
+                                </svg>
+                                <span>Wind Speed</span>
+                            </div>
+                            <span class="value" id="windSpeed"></span>
+                        </div>
+                        <div class="detail-item pressure-effect">
+                            <div class="detail-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="1"></circle>
+                                    <path d="M19.07 4.93L16.24 7.76M4.93 19.07l2.83-2.83M19.07 19.07l-2.83-2.83M4.93 4.93l2.83 2.83"></path>
+                                </svg>
+                                <span>Pressure</span>
+                            </div>
+                            <span class="value" id="pressure"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="additional-info">
+                <div class="info-box">
+                    <h3>UV Index</h3>
+                    <p id="uvIndex" class="info-value">-</p>
+                </div>
+                <div class="info-box">
+                    <h3>Visibility</h3>
+                    <p id="visibility" class="info-value">-</p>
+                </div>
+                <div class="info-box">
+                    <h3>Cloud Coverage</h3>
+                    <p id="cloudCover" class="info-value">-</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="weeklyForecast" class="weekly-forecast" style="display: none;">
+            <h3 class="forecast-title">📅 7-Day Forecast</h3>
+            <div class="forecast-container" id="forecastContainer"></div>
+        </div>
+
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <svg class="error-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <div id="errorText"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

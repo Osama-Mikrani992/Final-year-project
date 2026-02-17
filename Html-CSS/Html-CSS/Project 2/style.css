@@ -1,0 +1,138 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e5e5fd, #f9f9ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.apply_box {
+  max-width: 650px;
+  padding: 30px;
+  background-color: #fff;
+  margin: 0 auto;
+  margin-top: 40px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.apply_box:hover {
+  transform: translateY(-5px);
+}
+
+.apply_box h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1d1e4c;
+  margin-bottom: 10px;
+}
+
+.title_small {
+  font-size: 16px;
+  font-weight: 400;
+  color: #555;
+}
+
+/* Form Layout */
+.form_container {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.form_control, .textarea_control {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #3f51b5;
+  box-shadow: 0 0 6px rgba(63,81,181,0.3);
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  grid-column: span 2;
+}
+
+/* Checkbox & Radio Groups */
+.checkbox_group, .radio_group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.checkbox_group label, .radio_group label {
+  font-size: 14px;
+  background: #f9f9f9;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.checkbox_group label:hover, .radio_group label:hover {
+  background: #e5e5fd;
+}
+
+/* Button */
+.button_container {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+button {
+  background: #3f51b5;
+  border: none;
+  padding: 12px 30px;
+  color: #fff;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #283593;
+  transform: translateY(-3px);
+}
+  
